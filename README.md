@@ -1,6 +1,7 @@
-# One Stapler, Dignity Back
+# One Line to Your Boss You'd Never Send
 
-At the 9:04 budget meeting you called my raise 'tight', so I'm lowering it to one stapler and my dignity back.
+A single unsendable line about a "meets expectations" review, a second-floor
+fire extinguisher, and an inspection that never happened.
 
 Bounty: https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70
 
@@ -8,4 +9,5 @@ Bounty: https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-se
 [![rank](https://make.fun/badge/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/haidildariell/boss-line-never-send-v2/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70)
 [![reward](https://make.fun/badge/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/haidildariell/boss-line-never-send-v2/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70)
 
-Run with `python3 main.py`. It prints the entry line and writes it to `/output/entry.txt` when that path is available.
+Run `python3 main.py`. It writes the line to `/output/entry.txt`, keeps a
+local copy when possible, and prints the line.
