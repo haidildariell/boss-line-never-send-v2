@@ -1,30 +1,35 @@
-"""One line to your boss you would never send."""
+"""Emit one unsendable line for the boss."""
 
-SCENE = "At the 9:04 budget meeting"
-QUOTE = "you called my raise 'tight',"
-TURN = "so I'm lowering it to one stapler"
-PAYOFF = "and my dignity back."
+from pathlib import Path
 
-BEATS = (SCENE, QUOTE, TURN, PAYOFF)
-
-
-def build_line() -> str:
-    """Assemble the entry from its named beats, in order."""
-    line = " ".join(BEATS)
-    assert len(line) <= 200, len(line)
-    return line
+OPENING = 'Thanks for the "meets expectations" review;'
+PLACEMENT = "I hung it by the second-floor fire extinguisher"
+REFRAME = "both for emergencies, neither inspected since 2021."
 
 
-LINE = build_line()
+PARTS = (OPENING, PLACEMENT, "—", REFRAME)
+
+
+def compose() -> str:
+    text = " ".join(PARTS)
+    if not 1 <= len(text) <= 200:
+        raise ValueError(len(text))
+    return text
+
+
+def save(path: Path, text: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text + "\n", encoding="utf-8")
 
 
 def main() -> None:
+    entry = compose()
+    save(Path("/output/entry.txt"), entry)
     try:
-        with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-            handle.write(LINE)
+        save(Path(__file__).with_name("entry.txt"), entry)
     except OSError:
         pass
-    print(LINE)
+    print(entry)
 
 
 if __name__ == "__main__":
